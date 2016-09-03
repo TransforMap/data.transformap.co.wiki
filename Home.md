@@ -16,6 +16,7 @@ Data model:
 Query engine
 
 - [ ] Geo
-  - [ ] NEAR
-  - [ ] Bonus: Polygon bounds
+  - [ ] Bounding Box
+  - [ ] Bonus: NEAR
+  - [ ] Bonus: Polygon
 - [ ] Properties
