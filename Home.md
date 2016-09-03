@@ -1,0 +1,21 @@
+Welcome to the data.transformap.co wiki!
+
+Here we collect requirements for the implementation of a data service for transformap.
+
+Network services:
+
+- [x] CRUD JSON-over-HTTP-API
+- Authentication
+- Authorisation
+
+Data model:
+
+- [x] History
+- [x] UUID naming scheme
+
+Query engine
+
+- [ ] Geo
+  - [ ] NEAR
+  - [ ] Bonus: Polygon bounds
+- [ ] Properties
