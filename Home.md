@@ -5,8 +5,8 @@ Here we collect requirements for the implementation of a data service for transf
 Network services:
 
 - [x] CRUD JSON-over-HTTP-API
-- Authentication
-- Authorisation
+- [ ] Authentication
+- [ ] Authorisation
 
 Data model:
 
